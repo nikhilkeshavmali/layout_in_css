@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+  </head>
+  <style>
+    /* Resetting default margin/padding, setting font */
+    * {
+      margin: 0px;
+      padding: 0%;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* Logo section styling */
+    #logo-div {
+      width: 100; /* ❌ Missing unit (should be 100%) */
+      min-height: 50px;
+      background-color: lightgray;
+      padding-left: 2%;
+      line-height: 50px; /* Vertical center */
+      margin-bottom: 10px;
+    }
+
+    /* Navigation bar styling */
+    #nav-div {
+      width: 100%;
+      min-height: 30px;
+      background-color: gray;
+      text-align: center;
+      line-height: 30px;
+      margin-bottom: 10px;
+    }
+
+    /* Header/Banner styling */
+    #header-banner-div {
+      width: 100%;
+      min-height: 100px;
+      background-color: lightgray;
+      text-align: center;
+      line-height: 100px;
+      margin-bottom: 10px;
+    }
+
+    /* Main content wrapper (holds sidebar + body) */
+    #main-div {
+      width: 100%;
+      min-height: 400px;
+      margin-bottom: 10px;
+    }
+
+    /* Sidebar section */
+    #sidebar-div {
+      width: 20%;
+      min-height: 400px;
+      background-color: lightgray;
+      float: left;
+      text-align: center;
+      line-height: 400px;
+    }
+
+    /* Main body area */
+    #bodyarea-div {
+      width: 75%;
+      min-height: 400px;
+      background-color: lightgray;
+      float: right;
+      text-align: center;
+      line-height: 400px;
+    }
+
+    /* Clearfix technique to fix float overlap */
+    .clearfix::after {
+      content: " ";
+      display: block;
+      clear: both;
+    }
+
+    /* Footer styling */
+    #footer-div {
+      width: 100%;
+      min-height: 50px;
+      background-color: lightgray;
+      text-align: center;
+      line-height: 50px;
+    }
+
+    /* Wrapper for the entire layout */
+    #wrapper-div {
+      width: 100%;
+      /* width: 80%; - Optional center alignment */
+      margin: auto;
+    }
+  </style>
+
+  <body>
+    <div id="wrapper-div">
+      <!-- Logo area -->
+      <div id="logo-div">logo</div>
+
+      <!-- Navigation bar -->
+      <div id="nav-div">Navigation</div>
+
+      <!-- Header or banner -->
+      <div id="header-banner-div">Header/Banner</div>
+
+      <!-- Main content: sidebar + body -->
+      <div id="main-div" class="clearfix">
+        <div id="sidebar-div">Sidebar</div>
+        <div id="bodyarea-div">Body Area</div>
+      </div>
+
+      <!-- Footer -->
+      <div id="footer-div">Footer</div>
+    </div>
+  </body>
+</html>

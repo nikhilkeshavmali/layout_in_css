@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+        font-family: arial;
+        box-sizing: border-box;
+      }
+      #wrapper-div {
+        width: 100%;
+        min-height: 100px;
+        background-color: lightgray;
+        margin: auto;
+      }
+      #logo-div {
+        width: 100%;
+        min-height: 50px;
+        background-color: orange;
+        line-height: 50px;
+        padding-left: 2%;
+        margin: 10px;
+      }
+      #main-div {
+        width: 100%;
+        min-height: 500px;
+        background-color: red;
+      }
+      #left-div {
+        width: 25%;
+        min-height: 500px;
+        background-color: green;
+        float: left;
+      }
+      #right-div {
+        width: 70%;
+        min-height: 500px;
+        background-color: blue;
+        float: right;
+      }
+      .clearfix::after {
+        content: "";
+        display: block;
+        clear: both;
+      }
+      #header-banner-div {
+        width: 100%;
+        min-height: 150px;
+        background-color: lightgray;
+        margin-bottom: 10px;
+        text-align: center;
+        line-height: 150px;
+      }
+      #body-area-div {
+        width: 100%;
+        min-height: 300px;
+        background-color: lightgray;
+        text-align: center;
+        line-height: 300px;
+      }
+      #footer-div {
+        width: 100%;
+        min-height: 50px;
+        background-color: brown;
+        margin-top: 10px;
+        text-align: center;
+        line-height: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="wrapper-div">
+      <div id="logo-div">logo</div>
+      <div id="main-div" class="clearfix">
+        <div id="left-div">
+          <div id="sidebar-div">Side bar</div>
+          <div id="nav-div">Navigation</div>
+        </div>
+        <div id="right-div">
+          <div id="header-banner-div">Header/Banner</div>
+          <div id="body-area-div">Body Area</div>
+        </div>
+      </div>
+      <div id="footer-div">Footer</div>
+    </div>
+  </body>
+</html>
